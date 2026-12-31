@@ -7,8 +7,8 @@
           "condition": "match_tool",
           "count": 1,
           "minecraft:match_tool_filter_all": [
-            "minecraft_is_tool",
-            "minecraft_is_pickaxe"
+            "minecraft:is_tool",
+            "minecraft:is_pickaxe"
           ],
           "minecraft:match_tool_filter_any": [
             "minecraft:iron_tier",
