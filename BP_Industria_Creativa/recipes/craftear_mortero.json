@@ -2,7 +2,7 @@
   "format_version": "1.20.10",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "industria_creativa:craftear_mortero",
+      "identifier": "industria_creativa:craftear_mortero"
     },
     "tags": [
       "crafting_table"
