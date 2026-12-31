@@ -26,4 +26,4 @@ export {
   convertirEnergia,
   calcularEnergia,
   UNIDADES_ENERGIA
-} from "./electricidad/energia.js
+} from "./electricidad/energia.js";
