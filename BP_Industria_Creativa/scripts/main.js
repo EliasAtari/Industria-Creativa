@@ -1,6 +1,11 @@
 
 // Punto de entrada principal
 
+// Importaciones
+import "./industria/manoIzquierda.js";
+import "./industria/alumina.js";
+
+// Exportaciones
 export {
     convertirVoltaje,
     UNIDADES_VOLTAJE
