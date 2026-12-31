@@ -2,10 +2,10 @@
   "format_version": "1.21.50",
   "minecraft:block": {
     "description": {
-      "identifier": "industria_creativa:argentita"
+      "identifier": "industria_creativa:argentita_ore"
     },
     "components": {
-      "minecraft:display_name": "Argentita",
+      "minecraft:display_name": "Mena de Argentita",
       "minecraft:destroy_time": 3.5,
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 2,
@@ -20,7 +20,7 @@
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
         "*": {
-          "texture": "argentita",
+          "texture": "argentita_ore",
           "render_method": "opaque"
         }
       },
