@@ -1,0 +1,23 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "industria_creativa:argentita_feature"
+    },
+    "count": 8,
+    "replace_rules": [
+      {
+        "places_block": "industria_creativa:argentita",
+        "may_replace": [
+          "minecraft:stone"
+        ]
+      },
+      {
+        "places_block": "industria_creativa:argentita_pizarra_profunda",
+        "may_replace": [
+          "minecraft:deepslate"
+        ]
+      }
+    ]
+  }
+}
