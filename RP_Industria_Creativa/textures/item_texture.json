@@ -1,0 +1,18 @@
+"alumina": {
+  "textures": "textures/items/alumina"
+},
+"mortero_manual": {
+  "textures": "textures/items/mortero_manual"
+},
+"bauxita": {
+  "textures": "textures/items/bauxita"
+},
+"argentita": {
+  "textures": "textures/items/argentita"
+},
+"lingote_plata": {
+  "textures": "textures/items/lingote_plata"
+},
+"lingote_aluminio": {
+  "textures": "textures/items/lingote_aluminio"
+}
