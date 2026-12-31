@@ -4,9 +4,9 @@
     "description": {
       "identifier": "industria_creativa:fundir_argentita"
     },
-    "tags": {
+    "tags": [
       "blast_furnace"
-    }
+    ],
     "input": "industria_creativa:argentita",
     "output": "industria_creativa:lingote_plata"
   }
