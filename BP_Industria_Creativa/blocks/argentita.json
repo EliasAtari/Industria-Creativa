@@ -7,6 +7,14 @@
     "components": {
       "minecraft:display_name": "Argentita",
       "minecraft:destroy_time": 3.5,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2,
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:stone_tier_destructible"
+        ]
+      }
       "minecraft:explosion_resistance": 3.0,
       "minecraft:map_color": "#777777",
       "minecraft:geometry": "minecraft:geometry.full_block",
