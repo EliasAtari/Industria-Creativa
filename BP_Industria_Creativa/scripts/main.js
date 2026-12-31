@@ -2,9 +2,7 @@
 // Punto de entrada principal
 
 // Importaciones
-import "./industria/manoIzquierda.js";
-import "./industria/alumina.js";
-
+// Todavía no
 // Exportaciones
 export {
     convertirVoltaje,
