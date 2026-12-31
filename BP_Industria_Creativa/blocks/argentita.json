@@ -14,7 +14,7 @@
         "tags": [
           "minecraft:iron_tier_destructible"
         ]
-      }
+      },
       "minecraft:explosion_resistance": 3.0,
       "minecraft:map_color": "#777777",
       "minecraft:geometry": "minecraft:geometry.full_block",
