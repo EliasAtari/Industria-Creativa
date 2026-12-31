@@ -4,11 +4,17 @@
   "padding": 8,
   "num_mip_levels": 4,
   "texture_data": {
-    "aluminio_ore": {
-      "textures": "textures/blocks/aluminio_ore"
+    "bauxita_ore": {
+      "textures": "textures/blocks/bauxita_ore"
     },
-    "plata_ore": {
-      "textures": "textures/blocks/plata_ore"
+    "bauxita_pizarra_profunda": {
+      "textures": "textures/blocks/bauxita_pizarra_profunda"
+    },
+    "argentita_ore": {
+      "textures": "textures/blocks/argentita_ore"
+    },
+    "argentita_pizarra_profunda": {
+      "textures": "textures/blocks/argentita_pizarra_profunda"
     }
   }
 }
