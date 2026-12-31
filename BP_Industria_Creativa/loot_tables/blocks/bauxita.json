@@ -5,23 +5,22 @@
       "conditions": [
         {
           "condition": "match_tool",
-          "count": 1,
           "minecraft:match_tool_filter_all": [
             "minecraft:is_tool",
             "minecraft:is_pickaxe"
-          ]
+          ],
           "minecraft:match_tool_filter_any": [
             "minecraft:stone_tier",
             "minecraft:iron_tier",
-            "minecraft_diamond_tier",
-            "minecraft_netherite_tier"
+            "minecraft:diamond_tier",
+            "minecraft:netherite_tier"
           ]
         }
       ],
       "entries": [
         {
           "type": "item",
-          "name": "industria_creativa:bauxita
+          "name": "industria_creativa:bauxita"
         }
       ]
     }
