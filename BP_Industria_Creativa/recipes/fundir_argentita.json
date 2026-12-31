@@ -1,0 +1,13 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "industria_creativa:fundir_argentita"
+    },
+    "tags": {
+      "blast_furnace"
+    }
+    "input": "industria_creativa:argentita",
+    "output": "industria_creativa:lingote_plata"
+  }
+}
