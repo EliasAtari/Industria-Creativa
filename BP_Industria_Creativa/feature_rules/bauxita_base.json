@@ -6,7 +6,7 @@
       "places_feature": "industria_creativa:bauxita_feature"
     },
     "conditions": {
-      "placement_pass": "underground_pass"
+      "placement_pass": "underground_pass",
       "minecraft:biome_filter": [
         {
           "test": "has_biome_tag",
