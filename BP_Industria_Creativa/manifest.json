@@ -1,0 +1,31 @@
+
+{
+    "format_version": 2,
+    "header": {
+        "name": "Industria Creativa BP",
+        "description": "Sistema eléctrico e industrial",
+        "uuid": "a31f42b8-8c61-4e29-9b53-72d18c6a4f01",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 26, 50]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "b42f53c9-9d72-4f30-8c64-83e29d7b5a12",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "entry": "scripts/main.js",
+            "uuid": "c53a64da-ae83-4051-9d75-94f30e8c6b23",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.10.0"
+        }
+    ]
+}
