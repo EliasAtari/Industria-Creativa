@@ -2,10 +2,13 @@
   "format_version": "1.21.50",
   "minecraft:block": {
     "description": {
-      "identifier": "industria_creativa:bauxita"
+      "identifier": "industria_creativa:bauxita_ore",
+      "menu_category": {
+        "category": "nature"
+      }
     },
     "components": {
-      "minecraft:display_name": "Bauxita",
+      "minecraft:display_name": "Mena de Bauxita",
       "minecraft:destroy_time": 3.0,
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 2
@@ -20,7 +23,7 @@
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
         "*": {
-          "texture": "bauxita",
+          "texture": "bauxita_ore",
           "render_method": "opaque"
         }
       },
