@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "industria_creativa:plata_bruta",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
