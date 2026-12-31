@@ -1,98 +1,51 @@
-import {
-    system,
-    EquipmentSlot,
-    ItemStack
-} from "@minecraft/server";
 
-import { tieneAmbasManos } from "./manoIzquierda.js";
+import { ItemStack } from "@minecraft/server";
 
-const ID_BAUXITA = "industria_creativa:bauxita";
-const ID_MORTERO = "industria_creativa:mortero_manual";
-const ID_ALUMINA = "industria_creativa:alumina";
+// Identificadores
+const BAUXITA = "industria_creativa:bauxita";
+const ALUMINA = "industria_creativa:alumina";
+const DESGASTE_MINERAL = 100;
 
-const COMPONENTE = "industria_creativa:procesar_alumina";
-
-function procesarAlumina(jugador) {
-    if (jugador.typeId !== "minecraft:player") return;
-
-    const equipamiento = jugador.getComponent("minecraft:equippable");
-    const inventario = jugador.getComponent("minecraft:inventory");
-
-    if (!equipamiento || !inventario?.container) return;
-    if (!tieneAmbasManos(equipamiento)) return;
-
-    const principal = equipamiento.getEquipment(EquipmentSlot.Mainhand);
-    const secundaria = equipamiento.getEquipment(EquipmentSlot.Offhand);
-
-    let bauxita;
-    let mortero;
-    let ranuraBauxita;
-    let ranuraMortero;
-
-    if (
-        principal.typeId === ID_BAUXITA &&
-        secundaria.typeId === ID_MORTERO
-    ) {
-        bauxita = principal;
-        mortero = secundaria;
-        ranuraBauxita = EquipmentSlot.Mainhand;
-        ranuraMortero = EquipmentSlot.Offhand;
+export function procesarAlumina(contenedor, aplicarDesgaste) {
+    if (!contenedor || contenedor.size < 3) {
+        return false;
     }
 
-    else if (
-        principal.typeId === ID_MORTERO &&
-        secundaria.typeId === ID_BAUXITA
-    ) {
-        mortero = principal;
-        bauxita = secundaria;
-        ranuraMortero = EquipmentSlot.Mainhand;
-        ranuraBauxita = EquipmentSlot.Offhand;
+    const ingredienteA = contenedor.getItem(0);
+    const ingredienteB = contenedor.getItem(1);
+    const resultado = contenedor.getItem(2);
+
+    // La receta necesita únicamente una bauxita.
+    // No acepta una segunda entrada ocupada.
+    if (!ingredienteA && !ingredienteB) return false;
+    if (ingredienteA && ingredienteB) return false;
+
+    const casillaIngrediente = ingredienteA ? 0 : 1;
+    const bauxita = ingredienteA || ingredienteB;
+
+    if (bauxita.typeId !== BAUXITA) return false;
+
+    if (resultado) {
+        if (resultado.typeId !== ALUMINA) return false;
+        if (resultado.amount >= resultado.maxAmount) return false;
     }
 
-    else {
-        jugador.sendMessage("§cNecesitas bauxita y un mortero manual.");
-        return;
-    }
-
-    const durabilidad = mortero.getComponent("minecraft:durability");
-
-    if (!durabilidad) {
-        jugador.sendMessage("§cEl mortero no tiene durabilidad configurada.");
-        return;
-    }
-
-    const sobrante = inventario.container.addItem(
-        new ItemStack(ID_ALUMINA, 1)
-    );
-
-    if (sobrante) {
-        jugador.sendMessage("§cNo tienes espacio en el inventario.");
-        return;
-    }
-
+    // Consumir una bauxita.
     if (bauxita.amount > 1) {
         bauxita.amount -= 1;
-        equipamiento.setEquipment(ranuraBauxita, bauxita);
+        contenedor.setItem(casillaIngrediente, bauxita);
     } else {
-        equipamiento.setEquipment(ranuraBauxita, undefined);
+        contenedor.setItem(casillaIngrediente, undefined);
     }
 
-    durabilidad.damage += 1;
-
-    if (durabilidad.damage >= durabilidad.maxDurability) {
-        equipamiento.setEquipment(ranuraMortero, undefined);
-        jugador.sendMessage("§c¡El mortero manual se ha roto!");
+    if (resultado) {
+        resultado.amount += 1;
+        contenedor.setItem(2, resultado);
     } else {
-        equipamiento.setEquipment(ranuraMortero, mortero);
+        contenedor.setItem(2, new ItemStack(ALUMINA, 1));
     }
 
-    jugador.sendMessage("§aHas fabricado 1 Alumina.");
+    aplicarDesgaste(DESGASTE_MINERAL);
+
+    return true;
 }
-
-system.beforeEvents.startup.subscribe((evento) => {
-    evento.itemComponentRegistry.registerCustomComponent(COMPONENTE, {
-        onCompleteUse(datos) {
-            procesarAlumina(datos.source);
-        }
-    });
-});
