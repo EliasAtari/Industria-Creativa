@@ -7,7 +7,7 @@
     "count": 8,
     "replace_rules": [
       {
-        "places_block": "industria_creativa:argentita",
+        "places_block": "industria_creativa:argentita_ore",
         "may_replace": [
           "minecraft:stone"
         ]
