@@ -2,7 +2,7 @@
   "format_version": "1.20.20",
   "minecraft:item": {
     "description": {
-      "identifier": "industria_creativa:plata_bruta",
+      "identifier": "industria_creativa:argentita",
       "menu_category": {
         "category": "items"
       }
@@ -10,10 +10,10 @@
     "components": {
       "minecraft:max_stack_size": 64,
       "minecraft:icon": {
-        "texture": "plata_bruta"
+        "texture": "angentita"
       },
       "minecraft:display_name": {
-        "value": "Plata bruta"
+        "value": "Argentita"
       }
     }
   }
