@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:block": {
+    "description": {
+      "identifier": "industria_creativa:argentita"
+    },
+    "components": {
+      "minecraft:display_name": "Argentita",
+      "minecraft:destroy_time": 3.5,
+      "minecraft:explosion_resistance": 3.0,
+      "minecraft:map_color": "#777777",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "argentita",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:loot": "loot_tables/blocks/argentita.json"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:block": {
+    "description": {
+      "identifier": "industria_creativa:argentita_pizarra_profunda"
+    },
+    "components": {
+      "minecraft:display_name": "Argentita de pizarra profunda",
+      "minecraft:destroy_time": 3.5,
+      "minecraft:explosion_resistance": 3.0,
+      "minecraft:map_color": "#777777",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "argentita_pizarra_profunda",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:loot": "loot_tables/blocks/argentita.json"
+    }
+  }
+}

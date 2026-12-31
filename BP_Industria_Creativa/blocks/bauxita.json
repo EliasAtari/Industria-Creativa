@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:block": {
+    "description": {
+      "identifier": "industria_creativa:bauxita"
+    },
+    "components": {
+      "minecraft:display_name": "Bauxita",
+      "minecraft:destroy_time": 3.0,
+      "minecraft:explosion_resistance": 3.0,
+      "minecraft:map_color": "#9B6848",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "bauxita",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:loot": "loot_tables/blocks/bauxita.json"
+    }
+  }
+}
