@@ -7,6 +7,14 @@
     "components": {
       "minecraft:display_name": "Bauxita",
       "minecraft:destroy_time": 3.0,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:stone_tier_destructible"
+          }
+        ]
       "minecraft:explosion_resistance": 3.0,
       "minecraft:map_color": "#9B6848",
       "minecraft:geometry": "minecraft:geometry.full_block",
