@@ -1,0 +1,24 @@
+
+{
+    "format_version": 2,
+    "header": {
+        "name": "Industria Creativa RP",
+        "description": "Recursos visuales de Industria Creativa",
+        "uuid": "d64b75eb-bf94-4162-8e86-a5041f9d7c34",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 26, 50]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "e75c86fc-c0a5-4273-9f97-b61520a8e345",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "a31f42b8-8c61-4e29-9b53-72d18c6a4f01",
+            "version": [1, 0, 0]
+        }
+    ]
+}
