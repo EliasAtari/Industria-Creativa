@@ -13,8 +13,12 @@ export function establecerManoIzquierda(jugador, objeto) {
 
     if (!equipamiento) return false;
 
-    return equipamiento.setEquipment(
-        EquipmentSlot.Offhand,
-        objeto
-    );
+    return equipamiento.setEquipment(EquipmentSlot.Offhand, objeto);
+}
+
+export function tieneAmbasManos(equipamiento) {
+    const principal = equipamiento.getEquipment(EquipmentSlot.Mainhand);
+    const secundaria = equipamiento.getEquipment(EquipmentSlot.Offhand);
+
+    return !!principal && !!secundaria;
 }
