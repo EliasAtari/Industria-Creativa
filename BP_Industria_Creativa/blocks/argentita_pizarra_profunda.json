@@ -12,7 +12,7 @@
       },
       "minecraft:tags": {
         "tags": [
-          "minecraft:stone_tier_destructible"
+          "minecraft:iron_tier_destructible"
           }
         ]
       "minecraft:explosion_resistance": 3.0,
