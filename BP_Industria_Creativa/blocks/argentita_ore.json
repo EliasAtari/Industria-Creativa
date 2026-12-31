@@ -11,7 +11,7 @@
       "minecraft:display_name": "Mena de Argentita",
       "minecraft:destroy_time": 3.5,
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 2,
+        "seconds_to_destroy": 2
       },
       "minecraft:tags": {
         "tags": [
