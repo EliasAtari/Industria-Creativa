@@ -1,0 +1,16 @@
+{
+  "format_version": 1.12,
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "industria_creativa:fundir_bauxita"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "industria_creativa:bauxita
+    "output": "industria_creativa:lingote_aluminio"
+  }
+}
+  
+      
