@@ -8,7 +8,7 @@
       }
     },
     "components": {
-      "minecraft:display_name": "Mena de Argentita de Pizarra Profunda",
+      "minecraft:display_name": "Argentita de Pizarra Profunda",
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 2.0
       },
