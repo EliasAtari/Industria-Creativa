@@ -8,18 +8,16 @@
       }
     },
     "components": {
-      "minecraft:display_name": "Bauxita de pizarra profunda",
-      "minecraft:destroy_time": 4,
+      "minecraft:display_name": "Bauxita de Pizarra Profunda",
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 2.5
+        "seconds_to_destroy": 2.0
       },
-      "minecraft:tags": {
-        "tags": [
-          "minecraft:stone_tier_destructible"
-        ]
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
       },
-      "minecraft:explosion_resistance": 3.0,
-      "minecraft:map_color": "#9B6848",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "tag:minecraft:iron_tier_destructible": {},
+      "minecraft:map_color": "#777777",
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
         "*": {
