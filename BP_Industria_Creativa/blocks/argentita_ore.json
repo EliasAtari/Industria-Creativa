@@ -18,7 +18,7 @@
       "tag:minecraft:is_pickaxe_item_destructible": {},
       "tag:minecraft:iron_tier_destructible": {},
       "minecraft:map_color": "#777777",
-      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:geometry": "geometry.industria_creativa.argentita_ore",
       "minecraft:material_instances": {
         "*": {
           "texture": "argentita_ore",
