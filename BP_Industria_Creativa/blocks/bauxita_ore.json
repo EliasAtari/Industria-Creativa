@@ -9,17 +9,15 @@
     },
     "components": {
       "minecraft:display_name": "Mena de Bauxita",
-      "minecraft:destroy_time": 3.0,
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 2
+        "seconds_to_destroy": 2.0
       },
-      "minecraft:tags": {
-        "tags": [
-          "minecraft:stone_tier_destructible"
-        ]
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
       },
-      "minecraft:explosion_resistance": 3.0,
-      "minecraft:map_color": "#9B6848",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "tag:minecraft:iron_tier_destructible": {},
+      "minecraft:map_color": "#777777",
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
         "*": {
