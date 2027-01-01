@@ -1,17 +1,32 @@
 {
-    "format_version": "1.12",
+    "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
-        "description": { "identifier": "create:water_wheel" },
-        "tags": ["crafting_table"],
+        "description": {
+            "identifier": "industria_creativa:mortero_manual"
+        },
+        "tags": [
+            "crafting_table"
+        ],
         "pattern": [
             "A",
-            "B",
-            ""
+            "B"
         ],
         "key": {
-            "A": { "tag": "minecraft:stick" },
-            "B": { "item": "minecraft:bowl" }
+            "A": {
+                "item": "minecraft:stick"
+            },
+            "B": {
+                "item": "minecraft:bowl"
+            }
         },
-        "result": { "item": "industria_creativa:mortero_manual", "count": 1 }
+        "unlock": [
+            {
+                "item": "minecraft:bowl"
+            }
+        ],
+        "result": {
+            "item": "industria_creativa:mortero_manual",
+            "count": 1
+        }
     }
 }
