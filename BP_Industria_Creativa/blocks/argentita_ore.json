@@ -9,16 +9,14 @@
     },
     "components": {
       "minecraft:display_name": "Mena de Argentita",
-      "minecraft:destroy_time": 3.5,
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 2
+        "seconds_to_destroy": 2.0
       },
-      "minecraft:tags": {
-        "tags": [
-          "minecraft:iron_tier_destructible"
-        ]
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
       },
-      "minecraft:explosion_resistance": 3.0,
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "tag:minecraft:iron_tier_destructible": {},
       "minecraft:map_color": "#777777",
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
