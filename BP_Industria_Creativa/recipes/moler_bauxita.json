@@ -1,33 +1,32 @@
-
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-      "identifier": "industria_creativa:craftear_alumina"
-    },
-    "tags": [
-      "crafting_table"
-    ],
-    "pattern": [
-      "MB"
-    ],
-    "key": {
-      "M": {
-        "item": "industria_creativa:mortero_manual"
-      },
-      "B": {
-        "item": "industria_creativa:bauxita"
-      }
-    },
-    "result": [
-      {
-        "item": "industria_creativa:alumina",
-        "count": 1
-      },
-      {
-        "item": "industria_creativa:mortero_manual",
-        "count": 1
-      }
-    ]
-  }
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "industria_creativa:moler_bauxita"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "A",
+            "B"
+        ],
+        "key": {
+            "A": {
+                "item": "industria_creativa:bauxita"
+            },
+            "B": {
+                "item": "industria_creativa:mortero_manual"
+            }
+        },
+        "unlock": [
+            {
+                "item": "industria_creativa:mortero_manual"
+            }
+        ],
+        "result": {
+            "item": "industria_creativa:alumina",
+            "count": 1
+        }
+    }
 }
