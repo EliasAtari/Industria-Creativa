@@ -15,6 +15,12 @@
     },
     "argentita_pizarra_profunda": {
       "textures": "textures/blocks/argentita_pizarra_profunda"
+    },
+    "transformador_mt_monofasico": {
+      "textures": "textures/blocks/transformador_mt_monofasico"
+    },
+    "transformador_mt_trifasico": {
+      "textures": "textures/blocks/transformador_mt_trifasico"
     }
   }
 }
