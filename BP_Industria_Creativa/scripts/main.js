@@ -1,8 +1,8 @@
-
-// Punto de entrada principal
+// Punto de exportaciones e importaciones
 
 // Importaciones
-// Todavía no
+import "./transformadores_mt.js";
+
 // Exportaciones
 export {
     convertirVoltaje,
