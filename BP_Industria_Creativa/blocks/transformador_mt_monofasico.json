@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "industria_creativa:transformador_mt_monofasico",
+      "menu_category": {
+        "category": "items",
+        "group": "minecraft:itemGroup.name.transformadores"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.industria_creativa.transformador_mt_monofasico",
+      "minecraft:material_instance": {
+        "*": {
+          "texture": {
+            "transformador_mt_monofasico",
+            "render_method": "opaque"
+          }
+        },
+        "minecraft:collision_box": true,
+        "minecraft:selection": true,
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 5
+        },
+        "minecraft:destructible_by_explosion": {
+          "explosion_resistance": 10
+        }
+      }
+    }
+  }
+}
