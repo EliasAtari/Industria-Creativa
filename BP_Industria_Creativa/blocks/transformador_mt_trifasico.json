@@ -2,14 +2,15 @@
   "format_version": "1.21.80",
   "minecraft:block": {
     "description": {
-      "identifier": "industria_creativa:transformador_mt_trifasico",
+      "identifier":
+        "industria_creativa:transformador_mt_trifasico",
       "menu_category": {
         "category": "items",
-        "group": "minecraft:itemGroup.name.transformadores"
+        "group": "industria_creativa:itemGroup.name.transformadores"
       }
     },
     "components": {
-      "minecraft:display_name": "Transformador Trifasico de Media Tension",
+      "minecraft:display_name": "Transformador Trifásico de Media Tensión",
       "minecraft:geometry": "geometry.industria_creativa.transformador_mt_trifasico",
       "minecraft:material_instances": {
         "*": {
@@ -19,9 +20,6 @@
       },
       "minecraft:collision_box": true,
       "minecraft:selection_box": true,
-      "minecraft:block_entity": {
-        "dynamic_properties": true
-      },
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 3
       },
