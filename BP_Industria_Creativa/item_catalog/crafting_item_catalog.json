@@ -11,7 +11,8 @@
               "name": "industria_creativa:itemGroup.name.transformadores"
             },
             "items": [
-              "industria_creativa:transformador_mt_monofasico"
+              "industria_creativa:transformador_mt_monofasico",
+              "industria_creativa:transformador_mt_trifasico"
             ]
           }
         ]
