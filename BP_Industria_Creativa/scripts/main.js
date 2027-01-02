@@ -1,7 +1,8 @@
 // Punto de exportaciones e importaciones
 
 // Importaciones
-import "./transformadores_mt.js";
+// El script de transformadores se conectará aquí cuando la persistencia esté lista.
+// import "./industria/transformadores_mt.js";
 
 // Exportaciones
 export {
