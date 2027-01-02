@@ -12,7 +12,9 @@ const DIFERENCIA_MAXIMA = 30000;
 
 function obtenerClave(block) {
     const ubicacion = block.location;
-    return `ic:mt_${block.dimension.id}_${ubicacion.x}_${ubicacion.y}_${ubicacion.z}`;
+    const dimension = block.dimension.id.replace(":", "_");
+
+    return `ic:mt_${dimension}_${ubicacion.x}_${ubicacion.y}_${ubicacion.z}`;
 }
 
 async function abrirConfiguracion(player, block, tipo) {
@@ -41,10 +43,10 @@ async function abrirConfiguracion(player, block, tipo) {
             .label("Corriente de entrada: pendiente de conexión")
             .divider()
             .textField(
-                "Voltaje de salida pedido (V)",
-                "Ejemplo: 10000",
-                "10000"
-            )
+               "Voltaje de salida pedido (V)",
+               "Ejemplo: 10000",
+                 { defaultValue: "10000" }
+             )
             .submitButton("Confirmar");
 
         const respuesta = await formulario.show(player);
