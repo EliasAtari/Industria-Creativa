@@ -10,8 +10,7 @@
     },
     "components": {
       "minecraft:display_name": "Transformador Monofásico de Media Tensión",
-      "minecraft:geometry": {
-        "identifier": "geometry.industria_creativa.transformador_mt_monofasico"
+      "minecraft:geometry": "geometry.industria_creativa.transformador_mt_monofasico"
       },
       "minecraft:material_instances": {
         "base": {
