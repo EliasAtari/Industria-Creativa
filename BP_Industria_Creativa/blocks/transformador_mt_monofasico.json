@@ -5,30 +5,27 @@
       "identifier": "industria_creativa:transformador_mt_monofasico",
       "menu_category": {
         "category": "items",
-        "group": "minecraft:itemGroup.name.transformadores"
+        "group": "industria_creativa:itemGroup.name.transformadores"
       }
     },
     "components": {
-      "minecraft:display_name": "Transformador Monofasico de Media Tensión",
-      "minecraft:geometry": "geometry.industria_creativa.transformador_mt_monofasico",
-      "minecraft:material_instance": {
-        "*": {
-          "texture": {
-            "transformador_mt_monofasico",
-            "render_method": "opaque"
-          }
-        },
-        "minecraft:collision_box": true,
-        "minecraft:selection": true,
-        "minecraft:block_entity": {
-          "dynamic_properties": true
-        },
-        "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 5
-        },
-        "minecraft:destructible_by_explosion": {
-          "explosion_resistance": 10
+      "minecraft:display_name": "Transformador Monofásico de Media Tensión",
+      "minecraft:geometry": {
+        "identifier": "geometry.industria_creativa.transformador_mt_monofasico"
+      },
+      "minecraft:material_instances": {
+        "base": {
+          "texture": "transformador_mt_monofasico",
+          "render_method": "opaque"
         }
+      },
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10
       }
     }
   }
