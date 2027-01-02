@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "items",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "industria_creativa:transformador_mt_monofasico",
+              "name": "industria_creativa:itemGroup.name.transformadores"
+            },
+            "items": [
+              "industria_creativa:transformador_mt_monofasico"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
