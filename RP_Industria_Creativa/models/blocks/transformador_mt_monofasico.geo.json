@@ -3,7 +3,7 @@
   "minecraft:geometry": [
     {
       "description": {
-        "identifier": "geometry.powergrid.transformer_small",
+        "identifier": "geometry.industria_creativa.transformador_mt_monofasico",
         "texture_width": 32,
         "texture_height": 32,
         "visible_bounds_width": 2,
